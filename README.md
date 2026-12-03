@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35816567/README.md)
+[README.md](https://github.com/user-attachments/files/35816777/README.md)
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00e5ff&height=220&section=header&text=Shaldon%20Omondi%20Nonga&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cybersecurity%20%E2%80%A2%20AI%20Security%20%E2%80%A2%20AI%20Safety%20%E2%80%A2%20Software%20Engineering&descSize=16&descAlignY=58" width="100%" alt="header"/>
@@ -11,6 +11,7 @@
 
 <a href="https://nonga254.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/nonga/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/Nonga001"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="mailto:nongasheldon@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://tryhackme.com/p/ShaleKami254"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
 
